@@ -1,0 +1,14 @@
+/home/dvir/dev/n2t/cs_assembler/bin/Debug/net10.0/cs_assembler
+/home/dvir/dev/n2t/cs_assembler/bin/Debug/net10.0/cs_assembler.deps.json
+/home/dvir/dev/n2t/cs_assembler/bin/Debug/net10.0/cs_assembler.runtimeconfig.json
+/home/dvir/dev/n2t/cs_assembler/bin/Debug/net10.0/cs_assembler.dll
+/home/dvir/dev/n2t/cs_assembler/bin/Debug/net10.0/cs_assembler.pdb
+/home/dvir/dev/n2t/cs_assembler/obj/Debug/net10.0/cs_assembler.GeneratedMSBuildEditorConfig.editorconfig
+/home/dvir/dev/n2t/cs_assembler/obj/Debug/net10.0/cs_assembler.AssemblyInfoInputs.cache
+/home/dvir/dev/n2t/cs_assembler/obj/Debug/net10.0/cs_assembler.AssemblyInfo.cs
+/home/dvir/dev/n2t/cs_assembler/obj/Debug/net10.0/cs_assembler.csproj.CoreCompileInputs.cache
+/home/dvir/dev/n2t/cs_assembler/obj/Debug/net10.0/cs_assembler.dll
+/home/dvir/dev/n2t/cs_assembler/obj/Debug/net10.0/refint/cs_assembler.dll
+/home/dvir/dev/n2t/cs_assembler/obj/Debug/net10.0/cs_assembler.pdb
+/home/dvir/dev/n2t/cs_assembler/obj/Debug/net10.0/cs_assembler.genruntimeconfig.cache
+/home/dvir/dev/n2t/cs_assembler/obj/Debug/net10.0/ref/cs_assembler.dll
